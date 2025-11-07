@@ -44,3 +44,8 @@ fun DataApp(
     }
 }
 
+private fun cancelAndBackToFormulir(
+    navController: NavHostController
+) {
+    navController.popBackStack(Navigasi.Formulirku.name, inclusive = false)
+}
